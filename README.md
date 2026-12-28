@@ -78,7 +78,7 @@ The Logistics Management System is a Core Java and JDBC-based application develo
 3. Create the `logistics_db` database.
 4. Create the required database tables.
 5. Add MySQL Connector/J to the project build path.
-6. Update database username and password in DBConnection.java.
+6. Set the DB_PASSWORD environment variable before running the application.
 7. Run Main.java.
 
 ## Project Type
